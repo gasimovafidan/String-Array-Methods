@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\String-Array-Methods\bin\Debug\net8.0\String-Array-Methods.exe
+C:\Users\ASUS\Desktop\String-Array-Methods\bin\Debug\net8.0\String-Array-Methods.deps.json
+C:\Users\ASUS\Desktop\String-Array-Methods\bin\Debug\net8.0\String-Array-Methods.runtimeconfig.json
+C:\Users\ASUS\Desktop\String-Array-Methods\bin\Debug\net8.0\String-Array-Methods.dll
+C:\Users\ASUS\Desktop\String-Array-Methods\bin\Debug\net8.0\String-Array-Methods.pdb
+C:\Users\ASUS\Desktop\String-Array-Methods\obj\Debug\net8.0\String-Array-Methods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\String-Array-Methods\obj\Debug\net8.0\String-Array-Methods.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\String-Array-Methods\obj\Debug\net8.0\String-Array-Methods.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\String-Array-Methods\obj\Debug\net8.0\String-Array-Methods.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\String-Array-Methods\obj\Debug\net8.0\String-Array-Methods.dll
+C:\Users\ASUS\Desktop\String-Array-Methods\obj\Debug\net8.0\refint\String-Array-Methods.dll
+C:\Users\ASUS\Desktop\String-Array-Methods\obj\Debug\net8.0\String-Array-Methods.pdb
+C:\Users\ASUS\Desktop\String-Array-Methods\obj\Debug\net8.0\String-Array-Methods.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\String-Array-Methods\obj\Debug\net8.0\ref\String-Array-Methods.dll
